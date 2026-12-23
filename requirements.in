@@ -1,0 +1,14 @@
+# Data processing
+numpy
+pandas
+pyarrow
+
+# Visualization
+matplotlib
+
+# Utilities
+tqdm
+
+# Development and testing
+pytest
+ruff

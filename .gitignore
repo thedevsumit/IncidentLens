@@ -1,0 +1,51 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Datasets
+/data/raw/*
+/data/interim/*
+/data/processed/*
+
+# Generated artifacts
+/artifacts/models/*
+/artifacts/vocabularies/*
+
+# Directory placeholders
+!.gitkeep
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Runtime files
+*.log
+*.tmp
+
+# Allow test log fixtures
+!tests/fixtures/**/*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
