@@ -1,0 +1,29 @@
+{
+    "dataset": "Loghub HDFS",
+    "version": "v1",
+    "source": "https://zenodo.org/records/8196385",
+    "raw_logs": {
+        "total_lines": 11175629,
+        "size_bytes": 1577982906
+    },
+    "labels": {
+        "total_label_rows": 575061,
+        "unique_block_ids": 575061,
+        "missing_block_ids": 0,
+        "missing_labels": 0,
+        "duplicate_block_ids": 0,
+        "conflicting_labels": 0,
+        "invalid_block_ids": 0,
+        "invalid_labels": 0,
+        "normal_count": 558223,
+        "anomaly_count": 16838,
+        "normal_percentage": 97.072,
+        "anomaly_percentage": 2.928,
+        "imbalance_ratio": 33.1526
+    },
+    "sha256": {
+        "archive": "04f919f2185821f23f045dca611a7586429bdabc601bd7b43f30005f8e289b01",
+        "logs": "0783096174d7832c618337f9609e06e04abd86ddd7089b3c12b407e63bfebc52",
+        "labels": "1c711ed6c8848fc3243fb4d092f172f31d128c8a6ec7f26ebba72ab931885ed8"
+    }
+}
